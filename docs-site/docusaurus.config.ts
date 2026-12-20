@@ -115,7 +115,7 @@ const config: Config = {
             {label: 'aihub', href: 'https://docs.whaleal.com/aihub/'},
             {label: 'mongo-sync', href: 'https://docs.whaleal.com/mongo-sync/'},
             {label: 'rds-sync', href: 'https://docs.whaleal.com/rds-sync/'},
-            {label: 'mongodb-log', href: 'https://docs.whaleal.com/mongodb-log/'},
+            {label: 'mongo-analyzer', href: 'https://docs.whaleal.com/mongo-analyzer/'},
             {label: 'mongodb-exam-web', href: 'https://docs.whaleal.com/mongodb-exam-web/'},
             {label: 'IELTS 雅思学习', href: 'https://ielts.whaleal.com/'},
           ],
