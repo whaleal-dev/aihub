@@ -9,7 +9,7 @@ tags: [integration]
 
 很多中转平台会复用 OpenAI 风格的 Chat Completions、Embeddings 或 Responses 协议。AIHub 里这类接入不需要新建一套 provider：优先按 `OPENAI` 平台接入，并把 `apiHost` 指向中转平台的 base URL。
 
-TroveBox 是一个 AI API 中转平台，入口是 [https://codex.trovebox.online/](https://codex.trovebox.online/)，可按 OpenAI-compatible 方式配置。
+TroveBox 是一个 AI API 中转平台，入口是 <a href="https://codex.trovebox.online/" rel="nofollow noopener" target="_blank">https://codex.trovebox.online/</a>，可按 OpenAI-compatible 方式配置。
 
 ## 1. 普通 Java 配置
 
@@ -77,7 +77,7 @@ IChatService chatService = aiServiceRegistry.getChatService("trovebox-low-cost")
 
 ## 4. OrcaRouter 命名入口
 
-OrcaRouter（[https://api.orcarouter.ai/](https://api.orcarouter.ai/)）也是 OpenAI 兼容协议，但 SDK 提供独立的 `PlatformType.ORCAROUTER`、`OrcaRouterConfig` 和默认 host，不必再手写 `OpenAiConfig#setApiHost(...)`。底层仍复用 `OpenAiChatService` 等实现，不另写协议适配。
+OrcaRouter（<a href="https://api.orcarouter.ai/" rel="nofollow noopener" target="_blank">https://api.orcarouter.ai/</a>）也是 OpenAI 兼容协议，但 SDK 提供独立的 `PlatformType.ORCAROUTER`、`OrcaRouterConfig` 和默认 host，不必再手写 `OpenAiConfig#setApiHost(...)`。底层仍复用 `OpenAiChatService` 等实现，不另写协议适配。
 
 支持面：Chat / Responses / Embedding / Audio / Image。不支持 Video、Realtime、Messages、Rerank、Music。
 

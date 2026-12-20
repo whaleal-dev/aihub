@@ -188,4 +188,4 @@ openAiConfig.setApiHost("https://codex.trovebox.online/");
 - 想让模型调用本地函数：看 [第一次工具调用](/docs/getting-started/first-tool-call)
 - 想继续看完整能力：看 [功能地图](/docs/getting-started/feature-map)
 
-→ API Javadoc：[`AiService`](https://javadoc.io/doc/com.whaleal/aihub/1.0.0/com/whaleal/aihub/service/factory/AiService.html) · [`IChatService`](https://javadoc.io/doc/com.whaleal/aihub/1.0.0/com/whaleal/aihub/service/IChatService.html)
+→ API Javadoc：<a href="https://javadoc.io/doc/com.whaleal/aihub/1.0.0/com/whaleal/aihub/service/factory/AiService.html" rel="nofollow noopener" target="_blank"><code>AiService</code></a> · <a href="https://javadoc.io/doc/com.whaleal/aihub/1.0.0/com/whaleal/aihub/service/IChatService.html" rel="nofollow noopener" target="_blank"><code>IChatService</code></a>
