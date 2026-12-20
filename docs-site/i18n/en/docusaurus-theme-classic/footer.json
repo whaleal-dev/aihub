@@ -76,7 +76,63 @@
     "description": "The label of footer link with label=贡献指南 linking to /docs/reference/about/contributing"
   },
   "copyright": {
-    "message": "Copyright (c) 2026 whaleal-dev · Built with Docusaurus",
+    "message": "Copyright (c) 2026 Whaleal. All rights reserved.",
     "description": "The footer copyright"
+  },
+  "link.title.独立子站": {
+    "message": "Sibling Sites",
+    "description": "Footer column title for 独立子站"
+  },
+  "link.title.Whaleal 站点": {
+    "message": "Whaleal Sites",
+    "description": "Footer column title for Whaleal 站点"
+  },
+  "link.item.label.quick-sms": {
+    "message": "quick-sms",
+    "description": "quick-sms sibling site link"
+  },
+  "link.item.label.aihub": {
+    "message": "aihub",
+    "description": "aihub sibling site link"
+  },
+  "link.item.label.mongo-sync": {
+    "message": "mongo-sync",
+    "description": "mongo-sync sibling site link"
+  },
+  "link.item.label.rds-sync": {
+    "message": "rds-sync",
+    "description": "rds-sync sibling site link"
+  },
+  "link.item.label.IELTS 雅思学习": {
+    "message": "IELTS Study",
+    "description": "IELTS sibling site link"
+  },
+  "link.item.label.官网": {
+    "message": "Website",
+    "description": "Whaleal official website link"
+  },
+  "link.item.label.产品": {
+    "message": "Products",
+    "description": "Whaleal products link"
+  },
+  "link.item.label.消息平台": {
+    "message": "Messaging Platform",
+    "description": "Whaleal messaging platform link"
+  },
+  "link.item.label.渠道集成": {
+    "message": "Integrations",
+    "description": "Whaleal integrations link"
+  },
+  "link.item.label.定价": {
+    "message": "Pricing",
+    "description": "Whaleal pricing link"
+  },
+  "link.item.label.帮助中心": {
+    "message": "Help Center",
+    "description": "Whaleal help center link"
+  },
+  "link.item.label.控制台": {
+    "message": "Console",
+    "description": "Whaleal console link"
   }
 }

@@ -68,7 +68,63 @@
     "description": "Issues 链接"
   },
   "copyright": {
-    "message": "Copyright (c) 2026 whaleal-dev · 基于 Docusaurus 构建",
+    "message": "Copyright (c) 2026 Whaleal. All rights reserved.",
     "description": "页脚版权"
+  },
+  "link.title.独立子站": {
+    "message": "独立子站",
+    "description": "页脚独立子站分组标题"
+  },
+  "link.title.Whaleal 站点": {
+    "message": "Whaleal 站点",
+    "description": "页脚 Whaleal 站点分组标题"
+  },
+  "link.item.label.quick-sms": {
+    "message": "quick-sms",
+    "description": "页脚链接：quick-sms"
+  },
+  "link.item.label.aihub": {
+    "message": "aihub",
+    "description": "页脚链接：aihub"
+  },
+  "link.item.label.mongo-sync": {
+    "message": "mongo-sync",
+    "description": "页脚链接：mongo-sync"
+  },
+  "link.item.label.rds-sync": {
+    "message": "rds-sync",
+    "description": "页脚链接：rds-sync"
+  },
+  "link.item.label.IELTS 雅思学习": {
+    "message": "IELTS 雅思学习",
+    "description": "页脚链接：IELTS 雅思学习"
+  },
+  "link.item.label.官网": {
+    "message": "官网",
+    "description": "页脚链接：官网"
+  },
+  "link.item.label.产品": {
+    "message": "产品",
+    "description": "页脚链接：产品"
+  },
+  "link.item.label.消息平台": {
+    "message": "消息平台",
+    "description": "页脚链接：消息平台"
+  },
+  "link.item.label.渠道集成": {
+    "message": "渠道集成",
+    "description": "页脚链接：渠道集成"
+  },
+  "link.item.label.定价": {
+    "message": "定价",
+    "description": "页脚链接：定价"
+  },
+  "link.item.label.帮助中心": {
+    "message": "帮助中心",
+    "description": "页脚链接：帮助中心"
+  },
+  "link.item.label.控制台": {
+    "message": "控制台",
+    "description": "页脚链接：控制台"
   }
 }
