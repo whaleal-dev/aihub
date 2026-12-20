@@ -44,7 +44,7 @@ function HomepageHeader() {
           <Link className="button button--secondary button--lg" to="/docs/intro">
             开始阅读文档
           </Link>
-          <Link className="button button--info button--lg margin-left--md" to="/docs/getting-started/quickstart-java">
+          <Link className="button button--outline button--secondary button--lg margin-left--md" to="/docs/getting-started/quickstart-java">
             Java 快速开始
           </Link>
         </div>

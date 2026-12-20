@@ -1,12 +1,52 @@
+/**
+ * 独立文档站主题变量。浅色/深色成对，跟随 Docusaurus 的 data-theme。
+ * 🔴 品牌主色遵循项目公约 shell-ui-contract.md §1.1（2026-12-15 对齐）：
+ *    亮 base #e43730 = console --primary oklch(0.605 0.21 28)
+ *    暗 base #f4543d = console .dark --primary oklch(0.66 0.2 31)
+ *    与 docs.whaleal.com 根站逐值同源，用户跨子站切换无色差。
+ *    改主色只动这里，禁止在组件里另起一套橙红。
+ */
+
 :root {
-  --ifm-color-primary: #0b5ed7;
-  --ifm-color-primary-dark: #0a54c2;
-  --ifm-color-primary-darker: #094fb7;
-  --ifm-color-primary-darkest: #084194;
-  --ifm-color-primary-light: #1d6ee4;
-  --ifm-color-primary-lighter: #2c78e8;
-  --ifm-color-primary-lightest: #4b8cef;
+  --ifm-color-primary: #e43730;
+  --ifm-color-primary-dark: #cf2c27;
+  --ifm-color-primary-darker: #c42b26;
+  --ifm-color-primary-darkest: #a31c19;
+  --ifm-color-primary-light: #e5564b;
+  --ifm-color-primary-lighter: #e76457;
+  --ifm-color-primary-lightest: #e8877c;
   --ifm-code-font-size: 95%;
+  --ifm-link-color: #d62f28;  /* 正文链接专用深档：白底 4.89:1（品牌 base 保持不变） */
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #f4543d;
+  --ifm-color-primary-dark: #e74731;
+  --ifm-color-primary-darker: #dd4732;
+  --ifm-color-primary-darkest: #bd3b28;
+  --ifm-color-primary-light: #f66f59;
+  --ifm-color-primary-lighter: #f67b66;
+  --ifm-color-primary-lightest: #f79e8e;
+  --ifm-link-color: #f4543d;
+
+  /* 中性色与主站/console/cart-ui 深蓝板逐值同源（公约 §1.1）。 */
+  --ifm-background-color: #0f1629;
+  --ifm-background-surface-color: #172134;
+  --ifm-color-content: #f3f5f8;
+  --ifm-color-content-secondary: #cbd5e1;
+  --ifm-navbar-background-color: #131c2e;
+
+  --ifm-color-gray-0: #f3f5f8;
+  --ifm-color-gray-100: #e7ebf0;
+  --ifm-color-gray-200: #d6dce5;
+  --ifm-color-gray-300: #cbd5e1;
+  --ifm-color-gray-400: #aab5c4;
+  --ifm-color-gray-500: #959fae;
+  --ifm-color-gray-600: #6b7688;
+  --ifm-color-gray-700: #4a5568;
+  --ifm-color-gray-800: #3a4557;
+  --ifm-color-gray-900: #26313f;
+  --ifm-color-gray-1000: #0f1629;
 }
 
 .navbar__title {

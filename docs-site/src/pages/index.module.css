@@ -3,7 +3,7 @@
   text-align: center;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 40%, #0b5ed7 100%);
+  /* 与 docs.whaleal.com 根站一致：hero--primary 走品牌主色，不另起渐变（公约 §1.1）。 */
 }
 
 @media screen and (max-width: 996px) {
