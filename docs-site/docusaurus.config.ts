@@ -8,7 +8,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/aihub/';
 
 const config: Config = {
-  title: 'AIHub 文档站',
+  title: 'AIHub Java 大模型客户端 | Whaleal 文档',
   tagline: '面向 JDK 8+ 的 Java 大模型客户端',
   favicon: 'img/favicon.ico',
   future: {v4: true},
@@ -62,7 +62,7 @@ const config: Config = {
   themeConfig: {
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
-      title: 'AIHub 文档站',
+      title: 'AIHub · Whaleal',
       logo: {
         alt: 'AIHub Logo',
         src: 'img/logo.svg',
@@ -115,6 +115,8 @@ const config: Config = {
             {label: 'aihub', href: 'https://docs.whaleal.com/aihub/'},
             {label: 'mongo-sync', href: 'https://docs.whaleal.com/mongo-sync/'},
             {label: 'rds-sync', href: 'https://docs.whaleal.com/rds-sync/'},
+            {label: 'mongodb-log', href: 'https://docs.whaleal.com/mongodb-log/'},
+            {label: 'mongodb-exam-web', href: 'https://docs.whaleal.com/mongodb-exam-web/'},
             {label: 'IELTS 雅思学习', href: 'https://ielts.whaleal.com/'},
           ],
         },
