@@ -28,7 +28,6 @@ const config: Config = {
         docs: {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/whaleal-dev/aihub/tree/main/docs-site/',
         },
         blog: false,
         theme: {
