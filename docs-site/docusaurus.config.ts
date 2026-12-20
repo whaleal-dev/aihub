@@ -130,7 +130,7 @@ const config: Config = {
             {label: '定价', href: 'https://www.whaleal.com/zh/pricing/'},
             {label: '帮助中心', href: 'https://www.whaleal.com/zh/help/cart/'},
             {label: '控制台', href: 'https://console.whaleal.com'},
-            {label: '弃单召回', href: 'https://cart.whaleal.com'},
+            {label: '弃单挽回', href: 'https://cart.whaleal.com'},
           ],
         },
       ],
