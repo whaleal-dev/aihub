@@ -33,6 +33,10 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
+        sitemap: {
+          // 搜索页自带 noindex, follow，不能同时出现在 sitemap 里（信号自相矛盾）。
+          ignorePatterns: ['**/search'],
+        },
       } satisfies Preset.Options,
     ],
   ],
