@@ -30,12 +30,14 @@ const config: Config = {
       tagName: 'script',
       attributes: {},
       innerHTML: `var _hmt = _hmt || [];
+if (location.hostname === 'docs.whaleal.com') {
 (function() {
 var hm = document.createElement("script");
 hm.src = "https://hm.baidu.com/hm.js?a592df7e4a0c989182fad01e4332e365";
 var s = document.getElementsByTagName("script")[0];
 s.parentNode.insertBefore(hm, s);
-})();`,
+})();
+}`,
     },
   ],
   url: siteUrl,

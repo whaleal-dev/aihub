@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: aihub docs
-description: aihub is a JDK 8+ Java LLM client. It wraps vendor APIs and does not ship RAG, MCP, or Agent.
+description: aihub is a JDK 8+ Java LLM client that only wraps vendor HTTP/SSE APIs.
 ---
 
 # aihub docs
