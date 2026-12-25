@@ -76,7 +76,7 @@
     "description": "The label of footer link with label=贡献指南 linking to /docs/reference/about/contributing"
   },
   "copyright": {
-    "message": "Copyright (c) 2026 Whaleal. All rights reserved.",
+    "message": "Copyright (c) 2026 Whaleal. All rights reserved. · 沪ICP备16014802号-2",
     "description": "The footer copyright"
   },
   "link.title.独立子站": {
