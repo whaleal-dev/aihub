@@ -137,7 +137,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright (c) ${new Date().getFullYear()} Whaleal. All rights reserved. · <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">沪ICP备16014802号-2</a>`,
+      copyright: `Copyright (c) ${new Date().getFullYear()} Whaleal. All rights reserved. · 沪ICP备16014802号-2`,
     },
     prism: {
       theme: prismThemes.github,
