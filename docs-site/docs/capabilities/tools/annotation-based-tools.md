@@ -1,6 +1,6 @@
 ---
 title: 注解式工具
-description: "深入 @FunctionCall、@FunctionRequest、@FunctionParameter 三注解如何把 Java 类型绑定为 provider tool schema，详解 ToolUtil 生成链、类型映射规则与真实约束。"
+description: "@FunctionCall 等三注解如何把 Java 类型绑定为 provider tool schema，含 ToolUtil 类型映射与约束。"
 tags: [concept]
 ---
 

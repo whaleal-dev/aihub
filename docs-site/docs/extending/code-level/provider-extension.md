@@ -1,6 +1,6 @@
 ---
 title: Provider 扩展
-description: 讲清 AIHub provider extension：新增模型平台是显式工厂分发扩展，必须同时触碰 PlatformType、Configuration、AiService、DefaultAiServiceRegistry 与 Spring Boot starter，provider 支持矩阵显式维护而非自动发现。
+description: "新增模型平台的工厂分发扩展：需同步触碰 PlatformType、Configuration、AiService 与 starter。"
 tags: [concept]
 ---
 

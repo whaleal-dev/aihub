@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: 平台与服务矩阵
-description: 以 AiService 实现为准列出各 provider 对 Chat、Responses、Messages、Embedding、Rerank、Audio、Realtime、Image、Video、Music 的支持矩阵。
+description: "以 AiService 实现为准，列出各 provider 对 Chat、Responses、Messages、Embedding、音频与媒体支持矩阵。"
 tags: [reference]
 ---
 

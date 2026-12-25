@@ -1,6 +1,6 @@
 ---
 title: 核心类参考
-description: 客户端里最先看的类型。
+description: "客户端里最先看的核心类型：Configuration、AiService、IChatService 与请求返回对象。"
 tags: [reference]
 ---
 

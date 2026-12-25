@@ -1,6 +1,6 @@
 ---
-title: Spring Boot 快速开始
-description: Spring Boot 项目接入 AIHub 的最短路径：引入 starter、最小 application.yml 配置、AiService Bean 注入，并给出 controller 发出第一条模型请求的完整示例。
+title: "Spring 起步"
+description: "Spring Boot 接入 AIHub：引入 starter、最小 application.yml、AiService Bean 注入与示例。"
 tags: [how-to]
 ---
 

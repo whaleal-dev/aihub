@@ -1,6 +1,6 @@
 ---
 title: 包地图
-description: aihub 模块里值得先看的包。
+description: "aihub 模块中值得先看的包及职责，帮助快速定位配置、工厂、provider 适配与 starter 装配代码。"
 tags: [concept]
 ---
 

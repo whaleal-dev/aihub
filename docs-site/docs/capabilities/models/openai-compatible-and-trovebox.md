@@ -1,7 +1,7 @@
 ---
 sidebar_label: OpenAI-compatible / TroveBox
-title: OpenAI-compatible 与 TroveBox 中转平台配置
-description: OpenAI-compatible 中转平台（含 TroveBox）如何在 AIHub 里配置：普通 Java 与 Spring Boot 单/多 profile 写法、endpoint path 判断，以及常见 401/404 排查。
+title: "中转平台配置"
+description: "OpenAI-compatible 中转平台（含 TroveBox）配置：Java 与 Spring Boot 写法、路径判断与 401/404 排查。"
 tags: [integration]
 ---
 

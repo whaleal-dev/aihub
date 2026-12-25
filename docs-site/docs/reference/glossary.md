@@ -1,7 +1,7 @@
 ---
 sidebar_position: 999
 title: 术语表
-description: aihub 客户端文档用到的术语。
+description: "aihub 客户端文档用到的术语表：PlatformType、AiService、Chat 主线、流式事件与工具协议字段。"
 tags: [reference]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: SPI HTTP 栈
-description: 讲清 AIHub HTTP stack SPI：通过 ServiceLoader 把 Dispatcher 与 ConnectionPool 注入 starter 构造的统一 OkHttpClient，默认实现靠 META-INF/services 注册，丢失会导致启动失败，仅 starter 装配链自动生效。
+description: "AIHub HTTP stack SPI：ServiceLoader 注入 Dispatcher 与 ConnectionPool，实现缺失将启动失败。"
 tags: [concept]
 ---
 

@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import Head from '@docusaurus/Head';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 
@@ -37,7 +38,7 @@ function HomepageHeader() {
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">
-          {siteConfig.title}
+          AIHub Java 大模型客户端
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
@@ -79,7 +80,9 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="AIHub 是面向 JDK 8+ 的 Java 大模型客户端，封装 OpenAI / 通义 / DeepSeek / Anthropic 的 HTTP / SSE API；不做 RAG、MCP 或 Agent。">
+      description="AIHub 是 JDK 8+ 的 Java 大模型客户端，封装 OpenAI / 通义 / DeepSeek / Anthropic 的 API。">
+      {/* 首页 title 固定完整定位标题，不受文档页站点短名后缀影响 */}
+      <Head><title>AIHub Java 大模型客户端</title></Head>
       <HomepageHeader />
       <main>
         <QuickNavigation />

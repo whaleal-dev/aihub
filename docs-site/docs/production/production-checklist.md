@@ -1,6 +1,6 @@
 ---
 title: 上线前检查
-description: 使用 aihub 客户端上线前的检查项。
+description: "使用 aihub 客户端上线前的检查项：密钥配置、模型与 PlatformType 核对、超时与失败处理。"
 tags: [how-to]
 ---
 

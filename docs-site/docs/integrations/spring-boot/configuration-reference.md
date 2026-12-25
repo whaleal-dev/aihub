@@ -1,5 +1,5 @@
 ---
-title: Spring Boot 配置参考
+title: "Spring 配置参考"
 description: 按 aihub.* 能力面前缀梳理 AIHub 的 Spring Boot 配置，说明单实例与多实例注册表配置的流向与分层判断。
 tags: [reference]
 ---

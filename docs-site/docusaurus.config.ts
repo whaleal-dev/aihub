@@ -8,7 +8,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/aihub/';
 
 const config: Config = {
-  title: 'AIHub Java 大模型客户端',
+  title: 'AIHub Java 客户端',
   tagline: '面向 JDK 8+ 的 Java 大模型客户端',
   favicon: 'img/favicon.ico',
   future: {v4: true},
@@ -42,6 +42,8 @@ s.parentNode.insertBefore(hm, s);
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
   projectName: 'aihub',
+  // 百度统计 SPA 站内跳转 PV 补报（首屏由 <head> hm.js 上报，仅 docs.whaleal.com 放行）
+  clientModules: [require.resolve('./src/client/baidu-tongji.ts')],
   onBrokenLinks: 'throw',
   i18n: {
     defaultLocale: 'zh-Hans',

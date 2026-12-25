@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: AIHub 贡献指南
-description: How to contribute to AIHub — reporting issues, proposing changes, running docs-site local checks and Java module tests, and following the security disclosure policy.
+description: "How to contribute to AIHub: issues, changes, docs checks and Java tests."
 tags: [how-to]
 ---
 

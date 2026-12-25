@@ -1,5 +1,5 @@
 ---
-title: Spring Boot 自动配置
+title: "Spring 自动装配"
 description: 深入解析 aihub-spring-boot-starter 的真实装配链、初始化顺序与条件装配边界，理解统一 Configuration 与失败传播路径。
 tags: [integration]
 ---

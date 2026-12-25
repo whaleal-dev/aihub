@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: aihub 文档
-description: aihub 是 Whaleal 出品的 Java 大模型客户端，面向 JDK 8+，只封装厂商 HTTP / SSE API，不做 RAG / MCP / Agent。
+description: "aihub 是面向 JDK 8+ 的 Java 大模型客户端，只封装 OpenAI / 通义 / DeepSeek 等厂商 HTTP / SSE API。"
 ---
 
 # aihub 文档

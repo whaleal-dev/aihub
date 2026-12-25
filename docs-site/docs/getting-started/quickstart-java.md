@@ -1,6 +1,6 @@
 ---
 title: Java 快速开始
-description: 普通 Java / Maven 项目接入 AIHub 的最短路径：从依赖、环境变量到第一条同步 Chat 请求，给出可复制的 Configuration→AiService→IChatService 闭环代码与成功标准。
+description: "普通 Java / Maven 接入 AIHub 的最短路径：依赖、环境变量与第一条同步 Chat 请求，附可复制代码示例。"
 tags: [how-to]
 ---
 

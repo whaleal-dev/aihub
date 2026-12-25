@@ -1,7 +1,7 @@
 ---
 sidebar_position: 36
-title: Music 接口（生成与歌词）
-description: 讲解 IMusicService 音乐生成用法：submitMusic/submitLyrics 提交任务、fetch 轮询任务结果，Suno 适配、任务生命周期、字段模型与轮询要点。
+title: "Music 接口"
+description: "讲解 IMusicService 音乐与歌词生成用法：submitMusic/submitLyrics 提交任务、fetch 轮询结果与 Suno 适配。"
 tags: [how-to]
 ---
 

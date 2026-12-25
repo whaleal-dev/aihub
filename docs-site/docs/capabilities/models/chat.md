@@ -1,6 +1,6 @@
 ---
 title: Chat 主线
-description: 解析 AIHub Chat 主线的请求对象、自动 tool loop、passThroughToolCalls、SseListener 流式聚合和多模态接入等运行时行为。
+description: "解析 AIHub Chat 主线的请求对象、自动 tool loop、passThroughToolCalls 与 SseListener 流式聚合。"
 tags: [concept]
 ---
 

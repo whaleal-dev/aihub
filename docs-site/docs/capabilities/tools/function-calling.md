@@ -1,6 +1,6 @@
 ---
 title: 函数调用
-description: "讲清 AIHub 基座层 Function Calling 执行链：用注解声明工具、ToolUtil 按白名单生成 provider tool schema、请求挂载与 tool call 回流，及其与 MCP、Agent 的边界。"
+description: "讲清 AIHub Function Calling 执行链：注解声明、ToolUtil 白名单生成 schema、请求挂载与 tool call 回流。"
 tags: [concept]
 ---
 

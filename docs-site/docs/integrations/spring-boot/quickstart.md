@@ -1,6 +1,6 @@
 ---
-title: Spring Boot 快速开始
-description: Spring Boot 接入 AIHub 的最短成功路径：引入 starter、配置 aihub.*、注入 AiService 并发出第一个 ChatCompletion。
+title: "Spring 上手"
+description: "Spring Boot 接入 AIHub 的最短成功路径：引入 starter、配置 aihub.*、注入 AiService 并发出第一个请求。"
 tags: [how-to]
 ---
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 35
-title: Video 接口（生成与轮询）
-description: 讲解 IVideoService 视频生成用法：create 提交任务、retrieve 轮询状态、content 拉取成片字节流、remix 改写，OpenAI 兼容网关、multipart 提交与异步轮询模型。
+title: "Video 接口"
+description: "讲解 IVideoService 视频生成用法：create 提交、retrieve 轮询、content 拉取成片与 remix 改写。"
 tags: [how-to]
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: Chat 与 Responses 对比
+title: "双主线对比"
 description: 从输入心智、provider 覆盖、工具集成、流式语义和多模态投影等维度对比 Chat 与 Responses 两条主线，帮你完成选型。
 tags: [concept]
 ---

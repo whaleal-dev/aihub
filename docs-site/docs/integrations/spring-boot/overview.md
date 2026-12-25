@@ -1,5 +1,5 @@
 ---
-title: Spring Boot 总览
+title: "Spring 总览"
 description: aihub-spring-boot-starter 把客户端注入 Spring，不重新定义模型语义。
 tags: [integration]
 ---

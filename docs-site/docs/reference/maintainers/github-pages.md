@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-title: GitHub Pages 部署
+title: "文档站部署"
 description: aihub 文档站发布在 whaleal.com/aihub，由 Actions 构建 docs-site。
 tags: [how-to]
 ---
