@@ -12,6 +12,20 @@ const config: Config = {
   tagline: '面向 JDK 8+ 的 Java 大模型客户端',
   favicon: 'img/favicon.ico',
   future: {v4: true},
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'AIHub Java 大模型客户端',
+        url: 'https://docs.whaleal.com/aihub/',
+        inLanguage: 'zh-CN',
+        description: 'AIHub 是面向 JDK 8+ 的 Java 大模型客户端，封装 OpenAI / 通义 / DeepSeek / Anthropic 的 HTTP / SSE API；不做 RAG、MCP 或 Agent。',
+      }),
+    },
+  ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
@@ -34,8 +48,9 @@ const config: Config = {
           customCss: './src/css/custom.css',
         },
         sitemap: {
-          // 搜索页自带 noindex, follow，不能同时出现在 sitemap 里（信号自相矛盾）。
-          ignorePatterns: ['**/search'],
+          // 搜索页自带 noindex, follow，不能同时出现在 sitemap 里（信号自相矛盾）；
+          // 标签聚合页无独立描述与检索价值，一并排除，避免薄页稀释。
+          ignorePatterns: ['**/search', '**/tags/**'],
         },
       } satisfies Preset.Options,
     ],
