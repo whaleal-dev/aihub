@@ -25,6 +25,18 @@ const config: Config = {
         description: 'AIHub 是面向 JDK 8+ 的 Java 大模型客户端，封装 OpenAI / 通义 / DeepSeek / Anthropic 的 HTTP / SSE API；不做 RAG、MCP 或 Agent。',
       }),
     },
+    {
+      // 百度统计（docs.whaleal.com 站点）：docs 域各站共用同一 ID。
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `var _hmt = _hmt || [];
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?a592df7e4a0c989182fad01e4332e365";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();`,
+    },
   ],
   url: siteUrl,
   baseUrl: siteBaseUrl,
