@@ -44,8 +44,13 @@ s.parentNode.insertBefore(hm, s);
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
   projectName: 'aihub',
-  // 百度统计 SPA 站内跳转 PV 补报（首屏由 <head> hm.js 上报，仅 docs.whaleal.com 放行）
-  clientModules: [require.resolve('./src/client/baidu-tongji.ts')],
+  // GA4：Docusaurus SPA 站内跳转不整页刷新，用 clientModule 的 onRouteDidUpdate
+  // 统一上报 page_view（与 www/console 共用 G-JPFTDT5XS2，报表按 hostname 区分）。
+  // GA4 + 百度统计 SPA 站内路由补报（百度统计首屏由 <head> hm.js 上报，故仅补站内跳转）
+  clientModules: [
+    require.resolve('./src/client/analytics.ts'),
+    require.resolve('./src/client/baidu-tongji.ts'),
+  ],
   onBrokenLinks: 'throw',
   i18n: {
     defaultLocale: 'zh-Hans',

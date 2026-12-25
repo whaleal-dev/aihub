@@ -54,6 +54,110 @@
   letter-spacing: 0.2px;
 }
 
+/* footer 与 docs 域各站逐值同源（深蓝板），跨站切换无 footer 色差。
+   --ga-banner-space 由 ConsentBanner 在横幅显示期间写入（= 横幅实测高度 + 偏移），
+   用于把 footer 撑高，避免 fixed 横幅压住版权行/链接；表态后变量被移除，margin 归零。 */
 .footer {
   --ifm-footer-background-color: #0f172a;
+  margin-bottom: var(--ga-banner-space, 0);
 }
+
+/* 分析同意横幅：与 docs 根站同款，明暗成对。
+   🔴 背景/文字用横幅专用变量，不要复用 --ifm-background-color：
+      Infima 在 :root 把它设为 #0000（透明），亮色模式下会让横幅透出下方
+      footer 内容、文字与深色 footer 叠在一起看不清。专用值保证任何主题下
+      都是不透明实底 + 成对前景色。
+   横幅显示期间由 ConsentBanner 按实测高度把 --ga-banner-space 写到 html 根，
+   .footer 的 margin-bottom 读取它把页面撑高，表态后变量移除、margin 归零；
+   不写死数值，避免不同屏宽下横幅换行导致留白不足。 */
+.ga-consent-banner {
+  --ga-banner-bg: #ffffff;
+  --ga-banner-fg: #1c1e21;
+  --ga-banner-muted: #4b5563;
+  --ga-banner-border: #d1d5db;
+  --ga-banner-btn-border: #9ca3af;
+  --ga-banner-btn-hover: #e5e7eb;
+
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  max-width: min(760px, calc(100vw - 32px));
+  padding: 14px 20px;
+  border: 1px solid var(--ga-banner-border);
+  border-radius: 10px;
+  background: var(--ga-banner-bg);
+  color: var(--ga-banner-fg);
+  box-shadow: 0 8px 24px rgb(15 23 42 / 20%);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+[data-theme='dark'] .ga-consent-banner {
+  --ga-banner-bg: #172134;
+  --ga-banner-fg: #f3f5f8;
+  --ga-banner-muted: #cbd5e1;
+  --ga-banner-border: #3a4557;
+  --ga-banner-btn-border: #6b7688;
+  --ga-banner-btn-hover: #26313f;
+}
+
+.ga-consent-banner__text {
+  flex: 1 1 320px;
+  margin: 0;
+  color: var(--ga-banner-fg);
+}
+
+.ga-consent-banner__actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+.ga-consent-banner__btn {
+  padding: 7px 18px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ga-consent-banner__btn--accept {
+  background: var(--ifm-color-primary, #e43730);
+  color: #fff;
+}
+
+.ga-consent-banner__btn--accept:hover {
+  background: var(--ifm-color-primary-dark, #cf2c27);
+}
+
+.ga-consent-banner__btn--decline {
+  background: transparent;
+  border-color: var(--ga-banner-btn-border);
+  color: var(--ga-banner-fg);
+}
+
+.ga-consent-banner__btn--decline:hover {
+  background: var(--ga-banner-btn-hover);
+}
+
+@media (max-width: 480px) {
+  .ga-consent-banner {
+    bottom: 12px;
+    padding: 12px 16px;
+  }
+
+  .ga-consent-banner__actions {
+    width: 100%;
+  }
+
+  .ga-consent-banner__btn {
+    flex: 1;
+  }
+}
+
