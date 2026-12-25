@@ -79,7 +79,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="AIHub 是面向 JDK 8+ 的 Java 大模型客户端，统一封装 OpenAI / 通义 / DeepSeek / Anthropic 的 HTTP / SSE API；不做 RAG、MCP 或 Agent 运行时。">
+      description="AIHub 是面向 JDK 8+ 的 Java 大模型客户端，封装 OpenAI / 通义 / DeepSeek / Anthropic 的 HTTP / SSE API；不做 RAG、MCP 或 Agent。">
       <HomepageHeader />
       <main>
         <QuickNavigation />

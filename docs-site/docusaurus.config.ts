@@ -8,7 +8,7 @@ const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
 const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/aihub/';
 
 const config: Config = {
-  title: 'AIHub Java 大模型客户端 | Whaleal 文档',
+  title: 'AIHub Java 大模型客户端',
   tagline: '面向 JDK 8+ 的 Java 大模型客户端',
   favicon: 'img/favicon.ico',
   future: {v4: true},
