@@ -113,19 +113,10 @@ s.parentNode.insertBefore(hm, s);
           position: 'left',
           label: '文档',
         },
-        {
-          type: 'search',
-          position: 'right',
-        },
-        {
-          type: 'localeDropdown',
-          position: 'right',
-        },
-        {
-          href: 'https://github.com/whaleal-dev/aihub',
-          label: 'GitHub',
-          position: 'right',
-        },
+        {type: 'search', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
+        {href: 'https://www.whaleal.com', label: '官网', position: 'right'},
+        {href: 'https://console.whaleal.com', label: '控制台', position: 'right'},
       ],
     },
     footer: {
