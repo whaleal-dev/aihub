@@ -1,18 +1,18 @@
 ---
-title: 核心类参考
-description: 客户端里最先看的类型。
+title: "Core Classes Reference"
+description: "The types to look at first in the client."
 tags: [reference]
 ---
 
-# 核心类参考
+# Core Classes Reference
 
-| 类型 | 作用 |
+| Type | Role |
 | --- | --- |
-| `Configuration` | 各厂商 Config |
-| `AiService` | 服务工厂 |
+| `Configuration` | Per-provider Config |
+| `AiService` | Service factory |
 | `IChatService` | Chat / Completions |
 | `IResponsesService` / `IMessagesService` | Responses / Anthropic Messages |
-| `ChatCompletion` / `ChatCompletionResponse` | Chat 请求与响应 |
-| `@FunctionCall` / `ToolUtil` | 可选：编 JSON Schema、本地 invoke |
+| `ChatCompletion` / `ChatCompletionResponse` | Chat request and response |
+| `@FunctionCall` / `ToolUtil` | Optional: build JSON Schema, local invoke |
 
-Javadoc：[API 参考](/docs/reference/api)。
+Javadoc: [API Reference](/docs/reference/api).

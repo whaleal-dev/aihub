@@ -1,14 +1,14 @@
 ---
-title: 上线前检查
-description: 使用 aihub 客户端上线前的检查项。
+title: "Production Checklist"
+description: "Checks before going live with the aihub client."
 tags: [how-to]
 ---
 
-# 上线前检查
+# Production Checklist
 
-- [ ] 依赖是 `com.whaleal:aihub`（或 starter），版本与 <a href="https://search.maven.org/artifact/com.whaleal/aihub" rel="nofollow noopener" target="_blank">Maven Central</a> 一致
-- [ ] API Key 来自环境变量或密钥管理，未进 git
-- [ ] `PlatformType` 与 Config / 模型名匹配
-- [ ] 超时、代理、baseUrl 按环境区分
-- [ ] 流式调用在连接断开时能结束监听
-- [ ] 若使用 `tools` 字段：应用侧对 `tool_calls` 有白名单，客户端不会替你执行
+- [ ] The dependency is `com.whaleal:aihub` (or the starter), and its version matches <a href="https://search.maven.org/artifact/com.whaleal/aihub" rel="nofollow noopener" target="_blank">Maven Central</a>
+- [ ] The API Key comes from an environment variable or secrets management, and is not in git
+- [ ] `PlatformType` matches the Config / model name
+- [ ] Timeout, proxy, and baseUrl are set per environment
+- [ ] Streaming calls end the listener when the connection drops
+- [ ] If the `tools` field is used: the application has an allowlist for `tool_calls`; the client does not execute them for you

@@ -1,18 +1,18 @@
 ---
-title: 第一次工具调用
-description: 客户端把 tools 编进请求、解析 tool_calls。执行工具由调用方完成。
+title: "First Tool Call"
+description: "The client encodes tools into the request and parses tool_calls; executing tools is up to the caller."
 tags: [concept]
 ---
 
-# 第一次工具调用
+# First Tool Call
 
-aihub 处理的是 **协议字段**，不是工具运行时。
+aihub handles **protocol fields**, not a tool runtime.
 
-1. 用 `@FunctionCall` 或手写 schema 得到 `tools`
-2. 放进 `ChatCompletion` / `ResponseRequest`
-3. 从响应里读 `tool_calls`
-4. **你的代码**执行函数，再把结果当 `tool` 消息发回去
+1. Get `tools` via `@FunctionCall` or a hand-written schema
+2. Put them into `ChatCompletion` / `ResponseRequest`
+3. Read `tool_calls` from the response
+4. **Your code** executes the function and sends the result back as a `tool` message
 
-本仓库不提供 MCP、Skill 文件加载或 Agent 循环。
+This repository provides no MCP, Skill file loading, or Agent loop.
 
-最短示例见 [Function Calling](/docs/capabilities/tools/function-calling) 与 [注解式工具](/docs/capabilities/tools/annotation-based-tools)。
+For the shortest examples see [Function Calling](/docs/capabilities/tools/function-calling) and [Annotation-based Tools](/docs/capabilities/tools/annotation-based-tools).

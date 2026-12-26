@@ -1,19 +1,19 @@
 ---
-title: 排障
-description: 客户端调用失败时先查密钥、baseUrl、模型名和 PlatformType。
+title: "Troubleshooting"
+description: "Check the API key, baseUrl, model name, and PlatformType first when a client call fails."
 tags: [how-to]
 ---
 
-# 排障
+# Troubleshooting
 
-| 现象 | 先查 |
+| Symptom | Check first |
 | --- | --- |
-| 401 / 403 | API Key、是否误用别的平台 key |
-| 404 / 模型不存在 | 模型名、baseUrl 是否带正确 path |
-| 超时 | 网络、代理、`timeout` |
-| SSE 无事件 | 是否走了流式接口、监听器是否绑定 |
-| 解析异常 | 厂商响应是否与当前实体字段不一致 |
+| 401 / 403 | API Key; whether a key from another platform was used by mistake |
+| 404 / model not found | Model name; whether baseUrl includes the correct path |
+| Timeout | Network, proxy, `timeout` |
+| No SSE events | Whether a streaming API was used; whether a listener is bound |
+| Parse error | Whether the provider response matches the current entity fields |
 
-不要把完整密钥贴到 Issue。可提供 provider、baseUrl 类型和模型名。
+Do not paste full credentials into an Issue. You may provide the provider, the baseUrl type, and the model name.
 
-更多见 [Java 快速开始](/docs/getting-started/quickstart-java)。
+See also [Java Quickstart](/docs/getting-started/quickstart-java).
