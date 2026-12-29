@@ -1,8 +1,11 @@
 /** Post-build: add rel="noopener noreferrer nofollow" to external anchors in static HTML. */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const BUILD_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'build');
+// fileURLToPath 处理 Windows 盘符（new URL(...).pathname 会得到 "/D:/..."，
+// 交给 path.resolve 会拼成 "D:\D:\..." 导致 postbuild 在 Windows 下 ENOENT）。
+const BUILD_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'build');
 const REQUIRED = ['noopener', 'noreferrer', 'nofollow'];
 
 function isOwnDomain(url) {
